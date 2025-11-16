@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL.Giar & Shahawi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- واجهة الافتتاح -->
+    <div class="splash-screen" id="splashScreen">
+        <div class="splash-logo">
+            <div class="splash-logo-text">G&S</div>
+        </div>
+        <h1 class="splash-title">AL.Giar & Shahawi</h1>
+        <p class="splash-subtitle">كويزات الاساليب الكميه</p>
+        <div class="loading-bar">
+            <div class="loading-progress" id="loadingProgress"></div>
+        </div>
+    </div>
+
+    <!-- زر التحكم بالصوت -->
+    <div class="sound-toggle" id="soundToggle">
+        <i class="fas fa-volume-up"></i>
+    </div>
+
+    <!-- الهيدر -->
+    <header id="header" class="performance-optimized">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <div class="logo-img">G&S</div>
+                    <div class="logo-text">
+                        <div class="logo-main">AL.Giar & Shahawi</div>
+                        <div class="logo-subtitle">كويزات الاساليب الكميه</div>
+                    </div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#pdfs">ملفات PDF</a></li>
+                    <li><a href="#features">المميزات</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- قسم البطل -->
+    <section id="home" class="hero performance-optimized">
+        <div class="wolf-background"></div>
+        <div class="hero-content">
+            <h1>الجيار وشهاوي</h1>
+            <p>G & S</p>
+            <a href="#pdfs" class="cta-button floating">استكشف الملفات <i class="fas fa-arrow-down"></i></a>
+        </div>
+    </section>
+
+    <!-- قسم ملفات PDF -->
+    <section id="pdfs" class="pdf-section performance-optimized">
+        <div class="container">
+            <h2 class="section-title">ملفات PDF المتاحة</h2>
+            
+            <div class="search-container">
+                <input type="text" class="search-box" id="searchInput" placeholder="ابحث عن ملف PDF...">
+            </div>
+            
+            <div class="pdf-container" id="pdfContainer">
+                <!-- الملف 1 -->
+                <div class="pdf-card performance-optimized" data-title="حل الكويز الاول اساليب كميه الجزء الاول">
+                    <div class="pdf-icon">
+                        <i class="far fa-file-pdf"></i>
+                    </div>
+                    <div class="pdf-content">
+                        <h3>حل الكويز الاول اساليب كميه الجزء الاول</h3>
+                        <p>حل الكويز</p>
+                        <!-- رابط افتراضي بدلاً من المسار المحلي -->
+                        <a href="PDF/1.pdf" class="pdf-link" target="_blank">تحميل الملف <i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+
+                <!-- الملف 2 -->
+                <div class="pdf-card performance-optimized" data-title="حل الكويز الثانى اساليب كميه الجزء الاول">
+                    <div class="pdf-icon">
+                        <i class="far fa-file-pdf"></i>
+                    </div>
+                    <div class="pdf-content">
+                        <h3>حل الكويز الثانى اساليب كميه الجزء الاول</h3>
+                        <p>حل الكويز</p>
+                        <!-- رابط افتراضي بدلاً من المسار المحلي -->
+                        <a href="PDF/2.pdf" class="pdf-link" target="_blank">تحميل الملف <i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+
+                <!-- الملف 3 -->
+                <div class="pdf-card performance-optimized" data-title="حل الكويز الثالث اساليب كميه الجزء الاول">
+                    <div class="pdf-icon">
+                        <i class="far fa-file-pdf"></i>
+                    </div>
+                    <div class="pdf-content">
+                        <h3>حل الكويز الثالث اساليب كميه الجزء الاول</h3>
+                        <p>حل الكويز</p>
+                        <!-- رابط افتراضي بدلاً من المسار المحلي -->
+                        <a href="PDF/3.pdf" class="pdf-link" target="_blank">تحميل الملف <i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+
+                <!-- الملف 4 -->
+                <div class="pdf-card performance-optimized" data-title="حل الكويز الرابع اساليب كميه الجزء الاول">
+                    <div class="pdf-icon">
+                        <i class="far fa-file-pdf"></i>
+                    </div>
+                    <div class="pdf-content">
+                        <h3>حل الكويز الرابع اساليب كميه الجزء الاول</h3>
+                        <p>حل الكويز</p>
+                        <!-- رابط افتراضي بدلاً من المسار المحلي -->
+                        <a href="PDF/4.pdf" class="pdf-link" target="_blank">تحميل الملف <i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المميزات -->
+    <section id="features" class="features performance-optimized">
+        <div class="container">
+            <h2 class="section-title">مميزات المنصة</h2>
+            <div class="features-container">
+                <div class="feature-card performance-optimized">
+                    <div class="feature-icon">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <h3>تحميل سريع</h3>
+                    <p>تحميل الملفات بسرعة فائقة وبجودة عالية</p>
+                </div>
+
+                <div class="feature-card performance-optimized">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>متجاوب مع الجوال</h3>
+                    <p>تصميم متكامل يعمل على جميع الأجهزة والشاشات</p>
+                </div>
+
+                <div class="feature-card performance-optimized">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>جودة عالية</h3>
+                    <p>ملفات PDF عالية الجودة ومنظمة بشكل احترافي</p>
+                </div>
+
+                <div class="feature-card performance-optimized">
+                    <div class="feature-icon">
+                        <i class="fas fa-sync"></i>
+                    </div>
+                    <h3>تحديثات مستمرة</h3>
+                    <p>إضافة محتوى جديد بشكل دوري ومستمر</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer id="contact" class="performance-optimized">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">AL.Giar & Shahawi</div>
+                <p>🤍🤍</p>
+                
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                
+                <div class="copyright">
+                    جميع الحقوق محفوظة &copy; 2025 منصة AL.Giar & Shahawi
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
